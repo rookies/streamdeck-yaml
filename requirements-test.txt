@@ -1,2 +1,2 @@
-pylint == 4.2.0
+pylint == 4.2.1
 black == 26.12.0
